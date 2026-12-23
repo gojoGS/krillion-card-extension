@@ -1,0 +1,11 @@
+{
+  "name": "krillion-card-extension",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Export a shareable PNG card of Krillion daily dive results.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "package": "node build.mjs && node package.mjs"
+  }
+}

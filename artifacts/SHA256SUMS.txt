@@ -1,0 +1,2 @@
+06e5d9428c0b25cf76a7e89ce8266fbc008fe06b5e612e71efa960f88a8507e5  krillion-dive-card-firefox-1.1.0.zip
+e2db2e4cf302bf4a2446b1d94aa8019558dd40b506d8dc2cc7bfed350bac7a7b  krillion-dive-card-chrome-1.1.0.zip
